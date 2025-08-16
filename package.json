@@ -1,0 +1,19 @@
+{
+  "name": "locator",
+  "version": "0.1.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "keywords": [],
+  "author": "povario",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
